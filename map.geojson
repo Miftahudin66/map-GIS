@@ -1,0 +1,84 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Gedung B Universitas Nusa Putra"
+      },
+      "geometry": {
+        "coordinates": [
+          106.87363608175394,
+          -6.905329112596618
+        ],
+        "type": "Point"
+      },
+      "id": 0
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Lingkungan Universitas Nusa Putra": ""
+      },
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              106.87298809715634,
+              -6.90555648024079
+            ],
+            [
+              106.87379807790268,
+              -6.905545389138254
+            ],
+            [
+              106.87385393864326,
+              -6.904813375826848
+            ],
+            [
+              106.87306630219422,
+              -6.904746829106031
+            ],
+            [
+              106.87298809715634,
+              -6.90555648024079
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 1
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Gedung A Universitas Nusa Putra"
+      },
+      "geometry": {
+        "coordinates": [
+          106.87342381093771,
+          -6.904907650331779
+        ],
+        "type": "Point"
+      },
+      "id": 2
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "coordinates": [
+          [
+            106.87251886693178,
+            -6.905684027895674
+          ],
+          [
+            106.87392097153247,
+            -6.905589753545428
+          ]
+        ],
+        "type": "LineString"
+      }
+    }
+  ]
+}
